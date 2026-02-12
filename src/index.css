@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@layer base{
+   body{
+    font-family: 'Inter', sans-serif;
+   }
+   section{
+    @apply w-full md:py-[100px] px-[50px] lg:px-[80px]  overflow-hidden ;
+   }
+    h2{
+    @apply text-[40px]
+   }
+   h3{
+    @apply text-[24px]
+   }
+   p{
+    @apply text-[16px]
+   }
+   h4{
+    @apply text-[20px] font-semibold
+   }
+   span{
+    @apply text-[#8E5ADA] text-[18px]
+   }
+}
+@layer components{
+  .main-container{
+    @apply max-w-[1440px]
+  }
+}
