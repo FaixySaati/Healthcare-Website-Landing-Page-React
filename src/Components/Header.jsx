@@ -18,8 +18,8 @@ const Header = () => {
           <span className='text-[#FFFFFF]'>Somewhere, Earth</span>
           </div>
       </div>
-      <div className='flex justify-center bg-[#F0ECF7] py-[18px] px-[80px] w-full'>
-        <div className='max-w-[1440px] flex items-center w-full justify-between '>
+      <div className='flex justify-center bg-[#F0ECF7] py-[18px] px-[80px] w-full '>
+        <div className='max-w-[1440px] flex items-center w-full justify-between mx-auto'>
       <div>
        <img src='/images/AvidaLogo.svg'/>
       </div>

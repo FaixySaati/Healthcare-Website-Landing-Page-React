@@ -27,3 +27,9 @@
     @apply max-w-[1440px]
   }
 }
+@layer utilities{
+  .text-container{
+    -webkit-text-stroke: 2px white;
+    @apply text-transparent;
+  }
+}

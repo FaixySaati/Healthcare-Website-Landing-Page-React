@@ -10,12 +10,12 @@ const Services=[
     Text:"Consectetur vulputate vel vivamus massa blandit volutpat conubia magna.",
    },
   {
-    image:"/public/images/CardiologyServices.svg",
+    image:"/images/CardiologyServices.svg",
     Title:"Cardiology Services",
     Text:"Consectetur vulputate vel vivamus massa blandit volutpat conubia magna.",
    },
   {
-    image:"/public/images/DentalServices.svg",
+    image:"/images/DentalServices.svg",
     Title:"Dental Services",
     Text:"Consectetur vulputate vel vivamus massa blandit volutpat conubia magna.",
    },
