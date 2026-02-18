@@ -3,7 +3,7 @@ import React from 'react'
 const Header = () => {
   return (
     <div>
-      <div className='bg-[#8E5ADA] flex gap-[30px] items-center justify-center py-[8px]'>
+      <div className='bg-[#8E5ADA] hidden items-center justify-center py-[8px] md:flex gap-[30px]'>
           <div className='flex gap-[15px]'>
           <img src="/images/telephone.svg"/>
           <span className='text-[#FFFFFF]'>(+12)345-6789-1123</span>
@@ -18,7 +18,7 @@ const Header = () => {
           <span className='text-[#FFFFFF]'>Somewhere, Earth</span>
           </div>
       </div>
-      <div className='flex justify-center bg-[#F0ECF7] py-[18px] px-[80px] w-full '>
+      <div className='flex justify-center bg-[#F0ECF7] py-[18px] px-[50px] w-full '>
         <div className='max-w-[1440px] flex items-center w-full justify-between mx-auto'>
       <div>
        <img src='/images/AvidaLogo.svg'/>

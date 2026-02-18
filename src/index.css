@@ -4,10 +4,10 @@
     @apply font-sans m-0 p-0;
    }
    section{
-    @apply w-full md:py-[100px] px-[50px] lg:px-[80px]  overflow-x-hidden ;
+    @apply w-full py-[20px] px-[20px] md:py-[100px] px-[50px] lg:px-[50px] overflow-x-hidden ;
    }
     h2{
-    @apply text-[40px]
+    @apply text-[34px] xl:text-[40px]
    }
    h3{
     @apply text-[24px]
