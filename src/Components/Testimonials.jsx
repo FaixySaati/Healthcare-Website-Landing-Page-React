@@ -10,10 +10,10 @@ const Testimonials = () => {
     <h2>Patient Experiences That Speak for Themselves</h2>
     </div>
     <div className='flex  items-center gap-[30px] pt-[60px]  '>
-    <div className='w-1/2'>
+    <div className='w-1/2 hidden md:block'>
         <img className="w-[100%]" src="/images/Doctors-hear-patient-Experience.webp" alt="Doctors Enjoying while drinking Coffee"/>
     </div>
-    <div className='w-1/2'>
+    <div className='w-full md:w-1/2'>
     <div className='flex gap-[8px]'>
         <img src="/images/prevslider.svg"/>
         <img src="/images/nextSlider.svg"/>

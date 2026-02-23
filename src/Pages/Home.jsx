@@ -1,5 +1,7 @@
 import React from 'react'
 import './Home.css'
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 import Header from '../Components/Header'
 import Footer from '../Components/Footer'
 import Insight from '../Components/TwoRowTwoCol'
@@ -17,43 +19,46 @@ import AppointmentForm from '../Components/AppointmentForm'
 
 const Home = () => {
   return (
-    <div className='p-0 m-O home'>
+    <div className='p-0 m-0 '>
       <Header />
       <OurDetails />
-      {/* <div className='pb-[120px]'>
-        <div className='bg-[#8E5ADA] rounded-2xl px-[25px] py-[50px] absolute z-2 flex gap-[30px] top-[1150px] left-[50%] translate-x-[-50%]  w-[1440px]'>
+      <section className=''>
+        <div className='bg-[#8E5ADA] rounded-2xl px-[50px] py-[50px] absolute z-2 flex flex-wrap xl:flex-nowrap hidden lg:top-[940px] xl:gap-[30px] xl:top-[1050px] left-[50%] md:flex translate-x-[-50%] justify-between gap-[15px] md:top-[850px] md:w-full lg:w-full lg:flex-row  xl:w-[1500px]'>
           {HospitalInfo.map((info, index) => (
             <HospitalSatisfaction key={index} image={info.image} number={info.number} title={info.title} text={info.text} />
           ))}
         </div>
-      </div> */}
-      {/* <WelcomePage /> */}
-      {/* <div className='bg-[#F0ECF7]'>
+      </section>
+      <div className='pt-[120px] xl:pt-[0px]'>
+      <WelcomePage /></div>
+      <div className='bg-[#F0ECF7]'>
         <OurOffer BadgeValue="OurTeam"
           title="Personalized Healthcare Solutions for Every Stage of Life"
           text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo."
           buttonText="view More Services"
           ShowServicesCard={true}
         />
-      </div> */}
+      </div>
       <AppointmentForm />
-      {/* <OurCommitment /> */}
-      {/* <TreatmentSteps /> */}
-      {/* <OurTeam BadgeValue="OurTeam"
+       <TreatmentSteps />
+      <OurCommitment />
+     
+      <OurTeam BadgeValue="OurTeam"
         title="Your Health in the Hands of Trusted Experts"
         text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo."
         buttonText="view More Doctors"
         ShowTeamCard={true}
-      /> */}
-      {/* <ContactInfo />
-      <Testimonials /> */}
-      {/* <Insight BadgeValue="Insight"
+        ShowSlider={true}
+      />
+      <ContactInfo />
+      <Testimonials />
+      <Insight BadgeValue="Insight"
         title="Your Source for Health Tips and Medical Insights"
         text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo."
         buttonText="view blog more"
         ShowBlogCard={true}
-      /> */}
-      {/* <Footer /> */}
+      />
+      <Footer />
     </div>
   )
 }

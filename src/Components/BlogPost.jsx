@@ -10,7 +10,7 @@ export default function BlogCard({ image, date, buttonText, text }) {
                 <img src="./images/calendar.svg"/><p className="text-[#8E5ADA]">{date}</p>
             </div>
             <div className="flex items-center ">
-                <p className="text-black font-medium text-[22px]  whitespace-pre-line pt-[20px] pb-[30px]">{text}</p>
+                <p className="text-black font-medium lg:text-[22px] whitespace-pre-line pt-[20px] pb-[30px]">{text}</p>
             </div>
             <div className="flex ">
                 <Button text={buttonText}/>

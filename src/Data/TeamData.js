@@ -19,5 +19,10 @@ const MemberInfo=[
     Name:"Dr. Goe Bloggs",
     Profession:"Dr. Goe Bloggs",
    },
+   {
+    image:"/images/Drdavid.webp",
+    Name:"Dr. David Wilson MD",
+    Profession:"Hearth Specialist",
+   },
 ];
 export default MemberInfo

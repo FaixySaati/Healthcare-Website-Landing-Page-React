@@ -19,15 +19,15 @@ const steps = [
 
 const TreatmentSteps = () => {
   return (
-    <section className='flex flex-col jusify-center items-center'>
-      <div className='max-w-[1440px]'>
-    <div className='flex flex-col items-center justify-center gap-[22px]'>
+    <section className='flex flex-col justify-center items-center'>
+      <div className='max-w-[1440px] w-full'>
+    <div className='flex flex-col items-center text-center justify-center gap-[22px] '>
     <span>How it Works</span>  
     <h2>Your Path to Better Health, One Step at a Time</h2>
     </div>
-    <div className='flex gap-[30px] pt-[60px]'>
+    <div className='flex gap-[30px] pt-[60px] flex-wrap lg:flex-nowrap '>
         {steps.map((items,index)=>(
-        <div className='bg-[#F0ECF7] rounded-2xl flex p-[24px] gap-[30px] flex-col '>
+        <div className='bg-[#F0ECF7] rounded-2xl flex p-[24px] gap-[30px] flex-wrap flex-col flex-[40%]' key={index}>
         <div className='flex justify-between items-center'>
             <h3>{items.title}</h3>
             <p className='text-[#D9CFDF] text-[52px] '>{items.number}</p>

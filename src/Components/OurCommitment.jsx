@@ -28,13 +28,13 @@ const steps = [
             </div>
             <div className='flex flex-col gap-[25px] pt-[60px]'>
         {steps.map((items,index)=>(
-        <div key={index} className=' flex  gap-[30px] flex-col '>
-        <div className='flex justify-between items-center'>
+        <div key={index} className=' flex gap-[10px] flex-col md:gap-[30px]'>
+        <div className='flex justify-between items-center flex-row-reverse gap-[30px]  md:flex-row md:gap-[0px] lg:gap-[20px] xlgap-[0px]'>
             <h3 className="font-medium">{items.title}</h3>
             {/* <p className='text-[#D9CFDF] text-[52px] '>}</p> */}
             <img src={items.image}/>
              </div>
-        <div className="border-b border-[#1A0B30] ">
+        <div className="border-b border-[#1A0B30] text-center md:text-left">
           <p className="text-[#1A0B30] font-light pb-[20px]">{items.text}</p>
           </div>
         
@@ -43,7 +43,7 @@ const steps = [
         
         </div>
         </div>
-        <div>
+        <div className="hidden lg:block">
           <div>
           <img src="/images/DoctorsCommitmentToPateint.webp" alt="Doctor"/>
           </div>

@@ -6,7 +6,7 @@ const OurDetails = () => {
     return (
         <section className='flex justify-center bg-[url("/images/bg-FirstSection.webp")] bg-cover bg-center relative'>
             <div className='max-w-[1440px] flex flex-wrap w-full items-center justify-between lg:flex-nowrap gap-[40px] xl:gap-[166px]'>
-                <div className='w-full lg:w-1/2'>
+                <div className='w-full md:pb-[20px] lg:w-1/2 lg:pb-[0px]'>
                     <h1 className='text-[52px] font-medium'>Expert Medical Care and Resources for a Healthier Life</h1>
                     <p className='pt-[25px]'>Facilisis scelerisque commodo laoreet lacus felis dictum; nisl inceptos nascetur. Ornare natoque nisi vel erat aliquet pulvinar. Non penatibus lectus tempor; risus tellus aptent.</p>
                     <div className='flex gap-[25px] pt-[35px]'>
@@ -32,7 +32,7 @@ const OurDetails = () => {
                 </div>
                 <div className='w-1/2 relative '>
                     <img src="/images/DoctorWithRating.webp" alt="OurDetailsImage" className='hidden lg:flex w-full' />
-                    <div className="bg-white rounded-3xl pt-[15px] pl-[15px] pb-[11px] absolute z-2 lg:bottom-[131px] left-[-32px]" >
+                    <div className="bg-white rounded-3xl pt-[15px] pl-[15px] pb-[11px] absolute z-2  bottom-[-92px] left-[10px] hidden lg:block lg:bottom-[131px] lg:left-[-32px]" >
                         <div className='flex gap-[13px]'>
                             <img src="/images/RatingStar.svg" alt="Star" />
                             <p className="font-bold">4.9 Clients Rating</p>
@@ -46,7 +46,7 @@ const OurDetails = () => {
                         </div>
                         
                     </div>
-                    <div className="bg-[#8E5ADA] rounded-2xl p-[15px] text-white absolute z-2 w-auto  lg:top-[443px] right-[-29px] w-[40%]" >
+                    <div className="bg-[#8E5ADA] rounded-2xl p-[15px] text-white absolute z-2  left-[273px] top-[280px] xl:top-[443px] right-[-29px] xl:left-[393px] w-[40%] hidden  lg:w-auto lg:block" >
             <div className='flex gap-[15px] items-center'>
             <img src="/images/CertifiedCare.svg" alt="Certified Care" />
             <span className="text-[18px] text-white">Certified Care</span>
